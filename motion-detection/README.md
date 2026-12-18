@@ -85,7 +85,7 @@ When no regions are detected, the function returns `[-100, -100]` to indicate an
 
 The following diagram illustrates the complete motion detection architecture implemented in MATLAB Simulink.
 
-![Motion Detection Simulink Model](diagrams/simulink_diagram.png)
+![Motion Detection Simulink Model](simulink/simulink_diagram.png)
 
 ## Video Demonstration
 
