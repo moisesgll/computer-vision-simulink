@@ -78,7 +78,7 @@ The model uses two morphological operations:
 
 The following image shows the complete Simulink model developed for the object detection system.
 
-![Simulink Object Detection Diagram](simulink/Diagrama%20detecci%C3%B3n%20objetos.png)
+![Simulink Object Detection Diagram](simulink/Diagrama detección objetos.png)
 
 ## Video Demonstration
 
